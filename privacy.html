@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>纸间（Paperly）隐私政策 / Privacy Policy</title>
+<style>
+  :root { --fg:#1d1d1f; --muted:#6e6e73; --line:#d2d2d7; --bg:#ffffff; --accent:#0071e3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+         line-height:1.75; font-size:16px; }
+  .wrap { max-width:760px; margin:0 auto; padding:48px 24px 96px; }
+  h1 { font-size:30px; line-height:1.3; margin:0 0 8px; font-weight:700; }
+  .sub { color:var(--muted); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:21px; margin:40px 0 12px; font-weight:650; scroll-margin-top:24px; }
+  h3 { font-size:17px; margin:24px 0 8px; font-weight:600; }
+  p { margin:10px 0; }
+  ul { margin:10px 0; padding-left:22px; }
+  li { margin:6px 0; }
+  .lang-switch { display:flex; gap:8px; margin:24px 0 8px; }
+  .lang-switch a { text-decoration:none; color:var(--accent); font-size:14px; padding:6px 14px;
+                   border:1px solid var(--line); border-radius:980px; }
+  .divider { border:0; border-top:1px solid var(--line); margin:56px 0; }
+  .placeholder { background:#fff4e5; color:#8a5300; padding:0 4px; border-radius:4px; }
+  .note { background:#f5f5f7; border-radius:12px; padding:16px 18px; color:var(--muted); font-size:14px; margin:24px 0; }
+  .en h2 { font-size:20px; }
+  footer { margin-top:64px; padding-top:24px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  a { color:var(--accent); }
+  strong { font-weight:650; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>纸间（Paperly）隐私政策</h1>
+  <div class="sub">生效日期：2026 年 12 月 28 日 &nbsp;|&nbsp; 版本 1.0</div>
+
+  <div class="lang-switch">
+    <a href="#zh">中文</a>
+    <a href="#en">English</a>
+  </div>
+
+  <div class="note">
+    本政策描述「纸间」（Paperly，iOS 应用，Bundle ID：<code>com.demonview.paperly</code>）如何处理信息。
+  </div>
+
+  <!-- ===================== 中文版 ===================== -->
+  <section id="zh" class="zh">
+    <p><strong>概述：</strong>「纸间」是一款本地优先的阅读与记录工具。我们<strong>不收集、不上传、不出售</strong>你的任何个人信息。你的书籍、录音、阅读设置等全部数据仅保存在你自己的设备上，我们无从访问。</p>
+
+    <h2>1. 我们收集的信息</h2>
+    <p><strong>我们不收集任何个人信息。</strong>具体而言：</p>
+    <ul>
+      <li>无需注册账号，我们不采集你的姓名、邮箱、电话、位置等任何标识信息；</li>
+      <li>我们不使用任何分析（Analytics）、广告、追踪（Tracking）类第三方 SDK；</li>
+      <li>我们不会在自有服务器上存储你的任何数据。</li>
+    </ul>
+
+    <h2>2. 存储在设备本地的信息</h2>
+    <p>以下信息仅生成并保存在你的设备本地（应用沙盒内），不会离开你的设备：</p>
+    <ul>
+      <li><strong>你导入的内容：</strong>书籍文件（TXT、EPUB 等）、你通过相机功能录制的音视频；</li>
+      <li><strong>阅读数据：</strong>书签、阅读进度、批注、目录缓存；</li>
+      <li><strong>偏好设置：</strong>字体、主题、朗读引擎、翻页方式等（通过系统 UserDefaults 保存）；</li>
+      <li><strong>保险箱内容：</strong>你放入保险箱的文件（仅存于本地受保护目录）。</li>
+    </ul>
+    <p>删除应用即会删除上述全部本地数据；我们不保留任何副本。</p>
+
+    <h2>3. 网络请求（仅在你会话内主动触发时发生）</h2>
+    <p>「纸间」仅在以下情形与网络通信，且均<strong>不包含你个人信息的回传</strong>：</p>
+    <ul>
+      <li><strong>下载离线朗读模型：</strong>当你启用离线语音朗读时，应用会从 Hugging Face 开源社区（<code>huggingface.co</code> 或其国内镜像 <code>hf-mirror.com</code>）下载公开的语音合成模型文件。此过程仅下载模型资源，不会上传你的任何数据。</li>
+      <li><strong>HTTP 朗读（你自己配置的服务器）：</strong>如果你主动在设置中配置了第三方 HTTP 语音服务器，待朗读的文本会被发送到<strong>你所指定的那台服务器</strong>。该服务器由你自行选择与控制，我们无法访问、也不对其行为负责。如不希望文本离开设备，请仅使用「系统声音」或「离线」朗读。</li>
+      <li><strong>加载远程封面：</strong>若你导入的书籍引用了远程封面图片地址，应用可能从该地址加载图片以显示封面。</li>
+      <li><strong>应用内购买：</strong>订阅与买断由 Apple 通过 StoreKit 处理。我们无法获取你的支付信息（如银行卡号），相关数据由 Apple 依其隐私政策处理。</li>
+    </ul>
+
+    <h2>4. 系统权限</h2>
+    <p>应用可能申请以下权限，均仅在对应功能使用、且由你在系统弹窗中授权：</p>
+    <ul>
+      <li><strong>相机 / 麦克风：</strong>用于应用内的录制（保险箱）功能；</li>
+      <li><strong>照片库：</strong>用于将录制的成片导出保存到系统相册。</li>
+    </ul>
+    <p>拒绝授权不影响应用的其他阅读功能。</p>
+
+    <h2>5. 第三方服务</h2>
+    <ul>
+      <li><strong>Apple StoreKit：</strong>处理应用内购买，受 Apple 隐私政策约束；</li>
+      <li><strong>Hugging Face：</strong>提供开源语音模型下载，受其隐私政策约束。</li>
+    </ul>
+    <p>除上述外，我们不接入任何其他第三方数据服务。</p>
+
+    <h2>6. 信息安全</h2>
+    <p>你的数据受 iOS 系统沙盒机制保护，仅本应用可访问。由于我们不收集、不回传任何数据，也就不存在服务器侧的数据泄露风险。</p>
+
+    <h2>7. 数据保留与删除</h2>
+    <p>所有数据均存储在你的设备本地。卸载应用即彻底删除全部数据，无需我们执行任何服务器端操作（因为我们没有服务器端数据）。</p>
+
+    <h2>8. 儿童隐私</h2>
+    <p>「纸间」不面向儿童，也不会主动收集任何用户的个人信息（包括儿童）。若你是一名家长或监护人，且发现你的孩子向应用提供了信息，请联系我们，我们将协助处理。</p>
+
+    <h2>9. 本政策的变更</h2>
+    <p>我们可能不时更新本隐私政策。更新后的版本将在本页面发布，并载明新的生效日期。若变更重大，我们会通过应用内公告等合理方式提示。</p>
+
+    <h2>10. 联系我们</h2>
+    <p>如对本隐私政策有任何疑问，请通过电子邮件联系：nongli9100@gmail.com</p>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ===================== English ===================== -->
+  <section id="en" class="en">
+    <h1 style="font-size:26px;">Privacy Policy — Paperly</h1>
+    <div class="sub">Effective Date: December 28, 2026 &nbsp;|&nbsp; Version 1.0</div>
+
+    <p><strong>Summary:</strong> Paperly is a local-first reading and recording tool. We do <strong>not</strong> collect, upload, or sell any of your personal information. All your books, recordings, and reading settings are stored only on your own device, and we have no access to them.</p>
+
+    <h2>1. Information We Collect</h2>
+    <p><strong>We do not collect any personal information.</strong> Specifically:</p>
+    <ul>
+      <li>No account registration is required; we do not collect your name, email, phone, location, or any other identifiers;</li>
+      <li>We do not use any analytics, advertising, or tracking third-party SDKs;</li>
+      <li>We do not store any of your data on our own servers.</li>
+    </ul>
+
+    <h2>2. Information Stored Locally on Your Device</h2>
+    <p>The following is generated and stored only on your device (within the app sandbox) and never leaves it:</p>
+    <ul>
+      <li><strong>Content you import:</strong> book files (TXT, EPUB, etc.) and audio/video you record via the in-app camera feature;</li>
+      <li><strong>Reading data:</strong> bookmarks, reading progress, annotations, table-of-contents cache;</li>
+      <li><strong>Preferences:</strong> font, theme, speech engine, paging method, etc. (saved via system UserDefaults);</li>
+      <li><strong>Vault content:</strong> files you place in the vault (stored only in a local protected directory).</li>
+    </ul>
+    <p>Deleting the app deletes all of the above local data. We keep no copies.</p>
+
+    <h2>3. Network Requests (only when you actively trigger them)</h2>
+    <p>Paperly communicates over the network only in the following cases, and none of them involve sending back your personal information:</p>
+    <ul>
+      <li><strong>Downloading offline speech models:</strong> when you enable offline text-to-speech, the app downloads public speech-synthesis model files from the Hugging Face open-source community (<code>huggingface.co</code> or its China mirror <code>hf-mirror.com</code>). This only downloads model resources and uploads nothing of yours.</li>
+      <li><strong>HTTP speech (a server you configure yourself):</strong> if you voluntarily configure a third-party HTTP speech server in settings, the text to be read is sent to <strong>that server you specify</strong>. That server is chosen and controlled by you; we cannot access it and are not responsible for its behavior. To keep text on-device, use only "System Voice" or "Offline" speech.</li>
+      <li><strong>Loading remote cover art:</strong> if an imported book references a remote cover image URL, the app may load that image to display the cover.</li>
+      <li><strong>In-app purchases:</strong> subscriptions and one-time purchases are handled by Apple via StoreKit. We cannot access your payment information; such data is handled by Apple under its privacy policy.</li>
+    </ul>
+
+    <h2>4. System Permissions</h2>
+    <p>The app may request the following permissions, used only for the corresponding features and subject to your authorization in the system prompt:</p>
+    <ul>
+      <li><strong>Camera / Microphone:</strong> for the in-app recording (vault) feature;</li>
+      <li><strong>Photo Library:</strong> to export finished recordings to the system photo album.</li>
+    </ul>
+    <p>Declining these permissions does not affect other reading features.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <ul>
+      <li><strong>Apple StoreKit:</strong> processes in-app purchases, governed by Apple's privacy policy;</li>
+      <li><strong>Hugging Face:</strong> provides open-source speech models for download, governed by its privacy policy.</li>
+    </ul>
+    <p>Apart from the above, we do not integrate any other third-party data services.</p>
+
+    <h2>6. Data Security</h2>
+    <p>Your data is protected by the iOS sandbox mechanism and is accessible only to this app. Because we do not collect or transmit any data, there is no server-side data-leak risk.</p>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>All data is stored locally on your device. Uninstalling the app completely deletes all data — no server-side action is needed (because we hold no server-side data).</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>Paperly is not directed to children and does not knowingly collect personal information from any user, including children. If you are a parent or guardian and believe your child has provided information to the app, please contact us and we will assist.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. The updated version will be posted on this page with a new effective date. For material changes, we will notify you through reasonable means such as an in-app notice.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us by email: nongli9100@gmail.com</p>
+  </section>
+
+  <footer>
+    纸间（Paperly）· Bundle ID: com.demonview.paperly · 本政策英文译本仅供参考，如中英文有歧义，以中文版本为准。
+  </footer>
+
+</div>
+</body>
+</html>
